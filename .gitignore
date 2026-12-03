@@ -32,7 +32,7 @@ bin/
 .DS_Store
 
 **/input
-**/test
+**/*test*
 
 .idea/
 advent-2026.iml
